@@ -1,8 +1,14 @@
 class Calculator {
-add (a, b) {
+add(a, b) {
+if (typeof a !== 'number' || typeof b !== 'number') {
+throw new Error('invalid input: both arguments must be numbers');
+}
 return a + b;
 }
-subtract (a, b){
+subract(a, b) {
+if (typeof a !== 'number' || typeof b != 'number') {
+throw new Error('inavlid input: both arguments must be numbers');
+}
 return a - b;
 }
 }
