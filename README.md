@@ -1,11 +1,20 @@
 # Project Documentation
 
-##Introduction
-This Project aims to create a modern web application.
+## Introduction
+This project is a web application built with React and Node.js
 
-##Feature
--User Authentication
--Data Visualization
+## Technical Features
+- JWT-based authentication
+- Chart.js for data visualization
+- PostgreSQL database integration
 
-##Installation
-Run npm install to get started.
+## Development Setup
+-Prerequisites: Node.js 16+ , PostgreSQL 12+
+
+##Installation 
+- ```Bash
+- npm install
+- cp .env.example .env
+- npm rum db:migrate
+- npm run dev
+```
